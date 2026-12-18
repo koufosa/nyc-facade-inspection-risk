@@ -1,0 +1,101 @@
+{
+  "pluto": {
+    "url": "https://data.cityofnewyork.us/d/64uk-42ks",
+    "export": "Primary_Land_Use_Tax_Lot_Output_(PLUTO)_20261127 (4).csv",
+    "sha256": "9b00486f896de077b605a10375c24289e28c4d924977cfa6b1190c23131e7958",
+    "rows": 25335,
+    "selection": "numfloors >= 6"
+  },
+  "ecb": {
+    "url": "https://data.cityofnewyork.us/d/6bgk-3dad",
+    "source_rows": 1846999,
+    "cohort_rows": 384193,
+    "order": "isn_dob_bis_extract ascending (text)",
+    "chunks": [
+      {
+        "file": "DOB_ECB_Violations_20261127 (2).csv",
+        "sha256": "58b256a6b515b809913854906b2c625fd13a0fc894afcbc0c690c16e1b9b34cf",
+        "rows": 50000,
+        "first_key": "1",
+        "last_key": "1045141"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (3).csv",
+        "sha256": "e889dd5d03d07d9483e754a47460f68d7a459c2ed5f90dff0be554c62ddbd277",
+        "rows": 50000,
+        "first_key": "1045142",
+        "last_key": "1090227"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (4).csv",
+        "sha256": "812b9c5e4586d168d4dcf4ea97e4c057caa7d06cda0abefa22cd7c15dce5e0e0",
+        "rows": 100000,
+        "first_key": "1090228",
+        "last_key": "1180348"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (5).csv",
+        "sha256": "74ff613501fb4745f1702203b7f7a00e944dd2fe7eb2df1c0e8403c7455597c7",
+        "rows": 200000,
+        "first_key": "1180349",
+        "last_key": "1361377"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (6).csv",
+        "sha256": "b39ac22d61cfa6d97f8738cbd28c2e34187578173fad7f44ddd785459f34a440",
+        "rows": 200000,
+        "first_key": "1361378",
+        "last_key": "1542648"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (7).csv",
+        "sha256": "6536b86f77eb74b2831807db19f932c4774db7dd82718c9702ef816d4ecdf701",
+        "rows": 200000,
+        "first_key": "1542649",
+        "last_key": "1724411"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (8).csv",
+        "sha256": "f5971126c0e4766fed03f0dd3cf80073d8b39e7c6bd421f46a7780850f837600",
+        "rows": 200000,
+        "first_key": "1724412",
+        "last_key": "236204"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (9).csv",
+        "sha256": "56bfb11955fe68899033a424b2697765cdc6012d30e3b1849bee35b360e7965b",
+        "rows": 200000,
+        "first_key": "236205",
+        "last_key": "416418"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (10).csv",
+        "sha256": "f5bc6a90ead122a1d23279f2c7a793d0927d8345df3a9bb0752a231d801ab5d7",
+        "rows": 200000,
+        "first_key": "416419",
+        "last_key": "596637"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (11).csv",
+        "sha256": "ed816f4bfd024b12142db936f9cf20e2d041018d4ada6ec69c5e28b2bff50eab",
+        "rows": 200000,
+        "first_key": "596638",
+        "last_key": "777042"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (12).csv",
+        "sha256": "d627cabb1e0ba7d2166ca91cfc9cd2354695782d13af1b87f21e38fca9d82b7b",
+        "rows": 200000,
+        "first_key": "777043",
+        "last_key": "957518"
+      },
+      {
+        "file": "DOB_ECB_Violations_20261127 (13).csv",
+        "sha256": "14c66e8714c6a5a5a342c612cd16d5576108b28f290e9642398ee14e4cec2967",
+        "rows": 46999,
+        "first_key": "957519",
+        "last_key": "999999"
+      }
+    ]
+  }
+}
